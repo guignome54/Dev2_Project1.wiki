@@ -3,8 +3,8 @@
 ## Présentation du contexte de la problématique
 
 ### 1.1 Client
-	Nom: Mr.Bob
-	profession: gestionnaire de l’informatique dans une boite de comptabilité
+	**Nom**: Mr.Bob
+	**profession**: gestionnaire de l’informatique dans une boite de comptabilité
 
 ### 1.2 Métier et besoin
 	Mr. Bob est gestionnaire en informatique et désire un script de monitoring, surveillance qui lui permettrait de savoir quand est ce que ses clients lui donnent des factures.
@@ -24,8 +24,10 @@
 
 Comptable, il cherche une interface facile, rediriger les informations dans un csv
 
-## 5Fonctionnalités détaillées
-5.1 Interface en ligne de commande (CLI)
+## 5. Fonctionnalités détaillées
+
+**5.1 Interface en ligne de commande (CLI)**
+
 Description : Le script doit fournir une interface en ligne de commande permettant à l'utilisateur de configurer et d'exécuter l'application.
 Détails :
 Utiliser la librairie argparse pour gérer les options et les arguments.
