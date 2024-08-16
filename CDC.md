@@ -1,24 +1,30 @@
-Présentation du contexte de la problématique
+# Cahier des charges projets 1 : société de comptabilité
 
+## Présentation du contexte de la problématique
 
-1.1 Client
+### 1.1 Client
 	Nom: Mr.Bob
 	profession: gestionnaire de l’informatique dans une boite de comptabilité
 
-1.2 Métier et besoin
+### 1.2 Métier et besoin
 	Mr. Bob est gestionnaire en informatique et désire un script de monitoring, surveillance qui lui permettrait de savoir quand est ce que ses clients lui donnent des factures.
 
-Partie prenante au projet
-2.1 Client
+## 2Partie prenante au projet
+
+### 2.1 Client
 	-Mr. Bob
-2.2 Prestataires
+### 2.2 Prestataires
 	-Ladrière Guillaume
 
-Objectif/justification du projet
+
+## 3. Objectif/justification du projet
 	Mr Bob cherche un moyen dynamique de savoir quand il recevra de nouvelles factures. 
-Profil des utilisateurs
+
+## 4. Profil des utilisateurs
+
 Comptable, il cherche une interface facile, rediriger les informations dans un csv
-Fonctionnalités détaillées
+
+## 5Fonctionnalités détaillées
 5.1 Interface en ligne de commande (CLI)
 Description : Le script doit fournir une interface en ligne de commande permettant à l'utilisateur de configurer et d'exécuter l'application.
 Détails :
